@@ -1,4 +1,4 @@
-param location string
+hparam location string
 param environment string
 param tags object
 param appInsightsName string
